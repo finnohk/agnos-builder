@@ -40,7 +40,7 @@ result is the same.
 ## Build it yourself / modify
 
 ```sh
-git clone https://github.com/TianLiJun/agnos-builder.git
+git clone https://github.com/finnohk/agnos-builder.git
 cd agnos-builder
 git checkout m4-agnos-20.8        # or: git checkout agnos-20.8-m4
 git submodule update --init agnos-kernel-sdm845
